@@ -1,7 +1,7 @@
 {
  "meta": {
   "tag": "#88GUYV9J9",
-  "updated": "2026-12-02T02:42:15.533Z",
+  "updated": "2026-12-03T02:26:02.770Z",
   "status": "ok",
   "source": "Clash Royale API"
  },
@@ -12,8 +12,8 @@
   "trophies": 14000,
   "bestTrophies": 14000,
   "wins": 4512,
-  "losses": 4251,
-  "battleCount": 8763,
+  "losses": 4256,
+  "battleCount": 8768,
   "threeCrownWins": 2036,
   "arena": {
    "id": 54000144,
@@ -26,8 +26,8 @@
    "name": "TEAM - 1SA",
    "badgeId": 16000124
   },
-  "donations": 69,
-  "totalDonations": 48255,
+  "donations": 115,
+  "totalDonations": 48301,
   "currentPathOfLegendSeasonResult": {
    "leagueNumber": 2,
    "trophies": 0,
@@ -155,6 +155,191 @@
   "cardsOwned": 123
  },
  "battles": [
+  {
+   "type": "trail",
+   "battleTime": "20261202T150135.936Z",
+   "gameMode": {
+    "id": 72000065,
+    "name": "Showdown_Friendly"
+   },
+   "arena": {
+    "id": 54000163,
+    "name": "Legendary Arena",
+    "rawName": "Arena_competitive"
+   },
+   "team": [
+    {
+     "name": "Shiveshharan SH",
+     "tag": "#88GUYV9J9",
+     "crowns": 0
+    }
+   ],
+   "opponent": [
+    {
+     "name": "RICKY",
+     "tag": "#QPJC8CLC",
+     "crowns": 1,
+     "cards": [
+      26000012,
+      26000038,
+      27000006,
+      26000031,
+      26000001,
+      27000008,
+      28000000,
+      28000011
+     ]
+    }
+   ]
+  },
+  {
+   "type": "trail",
+   "battleTime": "20261202T145652.697Z",
+   "gameMode": {
+    "id": 72000065,
+    "name": "Showdown_Friendly"
+   },
+   "arena": {
+    "id": 54000163,
+    "name": "Legendary Arena",
+    "rawName": "Arena_competitive"
+   },
+   "team": [
+    {
+     "name": "Shiveshharan SH",
+     "tag": "#88GUYV9J9",
+     "crowns": 0
+    }
+   ],
+   "opponent": [
+    {
+     "name": "Top Ramen",
+     "tag": "#YRPVRPR9",
+     "crowns": 1,
+     "cards": [
+      28000006,
+      28000015,
+      26000047,
+      26000059,
+      26000057,
+      26000052,
+      28000001,
+      27000001
+     ]
+    }
+   ]
+  },
+  {
+   "type": "trail",
+   "battleTime": "20261202T145316.864Z",
+   "gameMode": {
+    "id": 72000474,
+    "name": "Challenge_AllCards_EventDeck_NoSet"
+   },
+   "arena": {
+    "id": 54000163,
+    "name": "Legendary Arena",
+    "rawName": "Arena_competitive"
+   },
+   "team": [
+    {
+     "name": "Shiveshharan SH",
+     "tag": "#88GUYV9J9",
+     "crowns": 0
+    }
+   ],
+   "opponent": [
+    {
+     "name": "sshots",
+     "tag": "#V9VYYRLRQ",
+     "crowns": 1,
+     "cards": [
+      26000056,
+      26000000,
+      26000012,
+      26000040,
+      27000003,
+      26000026,
+      28000004,
+      28000011
+     ]
+    }
+   ]
+  },
+  {
+   "type": "trail",
+   "battleTime": "20261202T100917.483Z",
+   "gameMode": {
+    "id": 72000474,
+    "name": "Challenge_AllCards_EventDeck_NoSet"
+   },
+   "arena": {
+    "id": 54000163,
+    "name": "Legendary Arena",
+    "rawName": "Arena_competitive"
+   },
+   "team": [
+    {
+     "name": "Shiveshharan SH",
+     "tag": "#88GUYV9J9",
+     "crowns": 0
+    }
+   ],
+   "opponent": [
+    {
+     "name": "Tracer-esport",
+     "tag": "#9RJVYYY9",
+     "crowns": 1,
+     "cards": [
+      26000037,
+      26000011,
+      26000023,
+      28000010,
+      26000034,
+      26000052,
+      28000012,
+      28000005
+     ]
+    }
+   ]
+  },
+  {
+   "type": "trail",
+   "battleTime": "20261202T100400.179Z",
+   "gameMode": {
+    "id": 72000474,
+    "name": "Challenge_AllCards_EventDeck_NoSet"
+   },
+   "arena": {
+    "id": 54000163,
+    "name": "Legendary Arena",
+    "rawName": "Arena_competitive"
+   },
+   "team": [
+    {
+     "name": "Shiveshharan SH",
+     "tag": "#88GUYV9J9",
+     "crowns": 0
+    }
+   ],
+   "opponent": [
+    {
+     "name": "Fares",
+     "tag": "#UQ282YY2G",
+     "crowns": 1,
+     "cards": [
+      26000022,
+      26000042,
+      26000099,
+      28000000,
+      26000040,
+      26000106,
+      27000002,
+      28000017
+     ]
+    }
+   ]
+  },
   {
    "type": "trail",
    "battleTime": "20261201T084814.000Z",
@@ -947,191 +1132,6 @@
       26000009,
       28000024,
       28000001
-     ]
-    }
-   ]
-  },
-  {
-   "type": "trail",
-   "battleTime": "20261125T050342.000Z",
-   "gameMode": {
-    "id": 72000065,
-    "name": "Showdown_Friendly"
-   },
-   "arena": {
-    "id": 54000163,
-    "name": "Legendary Arena",
-    "rawName": "Arena_competitive"
-   },
-   "team": [
-    {
-     "name": "Shiveshharan SH",
-     "tag": "#88GUYV9J9",
-     "crowns": 3
-    }
-   ],
-   "opponent": [
-    {
-     "name": " Saul✌ ",
-     "tag": "#9CLQRRUU",
-     "crowns": 0,
-     "cards": [
-      26000056,
-      26000026,
-      26000040,
-      28000004,
-      26000041,
-      28000003,
-      28000011,
-      26000058
-     ]
-    }
-   ]
-  },
-  {
-   "type": "trail",
-   "battleTime": "20261125T050040.000Z",
-   "gameMode": {
-    "id": 72000065,
-    "name": "Showdown_Friendly"
-   },
-   "arena": {
-    "id": 54000163,
-    "name": "Legendary Arena",
-    "rawName": "Arena_competitive"
-   },
-   "team": [
-    {
-     "name": "Shiveshharan SH",
-     "tag": "#88GUYV9J9",
-     "crowns": 1
-    }
-   ],
-   "opponent": [
-    {
-     "name": "Mufdog27",
-     "tag": "#RU00VLJR",
-     "crowns": 0,
-     "cards": [
-      26000015,
-      26000011,
-      26000039,
-      26000029,
-      26000032,
-      26000057,
-      28000017,
-      27000009
-     ]
-    }
-   ]
-  },
-  {
-   "type": "trail",
-   "battleTime": "20261125T045700.000Z",
-   "gameMode": {
-    "id": 72000065,
-    "name": "Showdown_Friendly"
-   },
-   "arena": {
-    "id": 54000163,
-    "name": "Legendary Arena",
-    "rawName": "Arena_competitive"
-   },
-   "team": [
-    {
-     "name": "Shiveshharan SH",
-     "tag": "#88GUYV9J9",
-     "crowns": 0
-    }
-   ],
-   "opponent": [
-    {
-     "name": "žï ñøú",
-     "tag": "#82CY99V2Q",
-     "crowns": 3,
-     "cards": [
-      26000055,
-      26000002,
-      26000050,
-      26000051,
-      28000025,
-      28000009,
-      27000010,
-      28000008
-     ]
-    }
-   ]
-  },
-  {
-   "type": "trail",
-   "battleTime": "20261125T045438.000Z",
-   "gameMode": {
-    "id": 72000065,
-    "name": "Showdown_Friendly"
-   },
-   "arena": {
-    "id": 54000163,
-    "name": "Legendary Arena",
-    "rawName": "Arena_competitive"
-   },
-   "team": [
-    {
-     "name": "Shiveshharan SH",
-     "tag": "#88GUYV9J9",
-     "crowns": 1
-    }
-   ],
-   "opponent": [
-    {
-     "name": "Hexel",
-     "tag": "#UYRY8GY99",
-     "crowns": 3,
-     "cards": [
-      26000008,
-      26000006,
-      28000008,
-      26000039,
-      26000015,
-      28000000,
-      27000009,
-      26000029
-     ]
-    }
-   ]
-  },
-  {
-   "type": "trail",
-   "battleTime": "20261125T045032.000Z",
-   "gameMode": {
-    "id": 72000065,
-    "name": "Showdown_Friendly"
-   },
-   "arena": {
-    "id": 54000163,
-    "name": "Legendary Arena",
-    "rawName": "Arena_competitive"
-   },
-   "team": [
-    {
-     "name": "Shiveshharan SH",
-     "tag": "#88GUYV9J9",
-     "crowns": 3
-    }
-   ],
-   "opponent": [
-    {
-     "name": "king Gabry",
-     "tag": "#9V0VL08J",
-     "crowns": 0,
-     "cards": [
-      26000037,
-      26000018,
-      26000007,
-      26000009,
-      26000067,
-      28000024,
-      28000001,
-      28000008
      ]
     }
    ]
