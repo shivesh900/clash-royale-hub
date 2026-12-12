@@ -1,7 +1,7 @@
 {
  "meta": {
   "tag": "#88GUYV9J9",
-  "updated": "2026-12-11T23:36:37.414Z",
+  "updated": "2026-12-12T14:51:03.441Z",
   "status": "ok",
   "source": "Clash Royale API"
  },
@@ -11,9 +11,9 @@
   "expLevel": 70,
   "trophies": 14000,
   "bestTrophies": 14000,
-  "wins": 4529,
-  "losses": 4275,
-  "battleCount": 8804,
+  "wins": 4531,
+  "losses": 4276,
+  "battleCount": 8807,
   "threeCrownWins": 2039,
   "arena": {
    "id": 54000144,
@@ -26,8 +26,8 @@
    "name": "TEAM - 1SA",
    "badgeId": 16000124
   },
-  "donations": 77,
-  "totalDonations": 48478,
+  "donations": 85,
+  "totalDonations": 48486,
   "currentPathOfLegendSeasonResult": {
    "leagueNumber": 1,
    "trophies": 0,
@@ -156,6 +156,163 @@
   "cardsOwned": 123
  },
  "battles": [
+  {
+   "type": "competitiveDuel",
+   "battleTime": "20261212T091746.931Z",
+   "gameMode": {
+    "id": 72000513,
+    "name": "Competitive_Multideck"
+   },
+   "arena": {
+    "id": 54000163,
+    "name": "Legendary Arena",
+    "rawName": "Arena_competitive"
+   },
+   "team": [
+    {
+     "name": "Shiveshharan SH",
+     "tag": "#88GUYV9J9",
+     "crowns": 4,
+     "trophyChange": 1,
+     "startingTrophies": 1
+    }
+   ],
+   "opponent": [
+    {
+     "name": "kiki78",
+     "tag": "#JYGG9V98",
+     "crowns": 1,
+     "startingTrophies": 1,
+     "cards": [
+      26000035,
+      26000036,
+      26000018,
+      26000004,
+      26000062,
+      28000003,
+      28000011,
+      27000002,
+      26000045,
+      26000012,
+      26000016,
+      26000064,
+      26000047,
+      26000008,
+      28000015,
+      27000010,
+      26000055,
+      26000014,
+      26000006,
+      26000063,
+      28000001,
+      26000051,
+      26000083,
+      28000007
+     ]
+    }
+   ]
+  },
+  {
+   "type": "competitiveDuel",
+   "battleTime": "20261212T090207.187Z",
+   "gameMode": {
+    "id": 72000513,
+    "name": "Competitive_Multideck"
+   },
+   "arena": {
+    "id": 54000163,
+    "name": "Legendary Arena",
+    "rawName": "Arena_competitive"
+   },
+   "team": [
+    {
+     "name": "Shiveshharan SH",
+     "tag": "#88GUYV9J9",
+     "crowns": 0,
+     "startingTrophies": 1
+    }
+   ],
+   "opponent": [
+    {
+     "name": "<c2>caprisun007",
+     "tag": "#208GVRYJP",
+     "crowns": 4,
+     "startingTrophies": 1,
+     "cards": [
+      26000064,
+      26000065,
+      27000000,
+      26000010,
+      26000021,
+      26000084,
+      28000011,
+      28000014,
+      26000035,
+      26000042,
+      26000036,
+      26000020,
+      26000046,
+      27000010,
+      28000001,
+      28000016
+     ]
+    }
+   ]
+  },
+  {
+   "type": "competitiveDuel",
+   "battleTime": "20261212T085009.818Z",
+   "gameMode": {
+    "id": 72000513,
+    "name": "Competitive_Multideck"
+   },
+   "arena": {
+    "id": 54000163,
+    "name": "Legendary Arena",
+    "rawName": "Arena_competitive"
+   },
+   "team": [
+    {
+     "name": "Shiveshharan SH",
+     "tag": "#88GUYV9J9",
+     "crowns": 4,
+     "trophyChange": 1
+    }
+   ],
+   "opponent": [
+    {
+     "name": "Sierra",
+     "tag": "#P2UV88UP",
+     "crowns": 2,
+     "cards": [
+      26000036,
+      26000003,
+      26000018,
+      26000005,
+      26000041,
+      26000011,
+      28000000,
+      28000008,
+      26000017,
+      26000055,
+      26000042,
+      27000006,
+      26000021,
+      28000004,
+      28000001,
+      26000031,
+      27000000,
+      26000072,
+      26000059,
+      26000010,
+      26000030,
+      28000011,
+      28000014,
+      28000018
+     ]
+    }
+   ]
+  },
   {
    "type": "trail",
    "battleTime": "20261211T085946.796Z",
@@ -969,119 +1126,6 @@
       28000001,
       26000049,
       26000033
-     ]
-    }
-   ]
-  },
-  {
-   "type": "pathOfLegend",
-   "battleTime": "20261207T051848.087Z",
-   "gameMode": {
-    "id": 72000464,
-    "name": "Ranked1v1_NewArena2"
-   },
-   "arena": {
-    "id": 54000163,
-    "name": "Legendary Arena",
-    "rawName": "Arena_competitive"
-   },
-   "team": [
-    {
-     "name": "Shiveshharan SH",
-     "tag": "#88GUYV9J9",
-     "crowns": 0
-    }
-   ],
-   "opponent": [
-    {
-     "name": "toad",
-     "tag": "#Q9U8Q2L",
-     "crowns": 1,
-     "cards": [
-      27000002,
-      26000018,
-      26000011,
-      28000009,
-      28000011,
-      26000042,
-      27000001,
-      26000057
-     ]
-    }
-   ]
-  },
-  {
-   "type": "pathOfLegend",
-   "battleTime": "20261207T051246.573Z",
-   "gameMode": {
-    "id": 72000464,
-    "name": "Ranked1v1_NewArena2"
-   },
-   "arena": {
-    "id": 54000163,
-    "name": "Legendary Arena",
-    "rawName": "Arena_competitive"
-   },
-   "team": [
-    {
-     "name": "Shiveshharan SH",
-     "tag": "#88GUYV9J9",
-     "crowns": 1,
-     "trophyChange": 30
-    }
-   ],
-   "opponent": [
-    {
-     "name": "alireza",
-     "tag": "#2JLRYJLVY",
-     "crowns": 0,
-     "cards": [
-      26000011,
-      26000017,
-      26000006,
-      28000001,
-      26000042,
-      28000002,
-      26000022,
-      26000037
-     ]
-    }
-   ]
-  },
-  {
-   "type": "pathOfLegend",
-   "battleTime": "20261206T065926.859Z",
-   "gameMode": {
-    "id": 72000464,
-    "name": "Ranked1v1_NewArena2"
-   },
-   "arena": {
-    "id": 54000163,
-    "name": "Legendary Arena",
-    "rawName": "Arena_competitive"
-   },
-   "team": [
-    {
-     "name": "Shiveshharan SH",
-     "tag": "#88GUYV9J9",
-     "crowns": 1,
-     "trophyChange": 30
-    }
-   ],
-   "opponent": [
-    {
-     "name": "FATHER",
-     "tag": "#YPLJ0GG2P",
-     "crowns": 0,
-     "cards": [
-      26000035,
-      26000006,
-      26000014,
-      26000106,
-      26000004,
-      26000064,
-      28000001,
-      28000011
      ]
     }
    ]
